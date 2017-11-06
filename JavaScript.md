@@ -1,13 +1,13 @@
 JavaScript
 
 DataTypes:
-  **Boolean**: True or False
-  **Number**: 
-  **String**: used to represent textual data. Each character is represented as a numbered index, beginning at 0.
-  **Undefined**
-  **Null**
-  **Symbol**
-  **Object**
+  **Boolean**: True or False<br>
+  **Number**: <br>
+  **String**: used to represent textual data. Each character is represented as a numbered index, beginning at 0.<br>
+  **Undefined**<br>
+  **Null**<br>
+  **Symbol**<br>
+  **Object**<br>
 
 
 Variables:
