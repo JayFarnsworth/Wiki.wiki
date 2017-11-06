@@ -1,6 +1,6 @@
 JavaScript
 
-DataTypes:
+DataTypes:<br><br>
   **Boolean**: True or False<br>
   **Number**: <br>
   **String**: used to represent textual data. Each character is represented as a numbered index, beginning at 0.<br>
