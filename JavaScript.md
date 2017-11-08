@@ -15,3 +15,6 @@ Variables:
 Functions:
   **Arguments**: 
 
+map method- takes every item in an array and does something to them. 
+filter
+reduce
